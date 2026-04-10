@@ -33,3 +33,11 @@ Defines database tables
 # 📄 views.py
 Contains business logic
 Handles request → returns response
+
+#### ORM Basis
+Models.objects.all(): Retrieve all objects from model
+Models.objects.filter(): Retrieve objects that match the given filter criteria
+Models.objects.get(): Returns single data only from model, does not support multiple results or empty results.
+Models.objects.values(): return only the  field values from model
+Models.objects.count(): Return the count of objects in the module.
+ 

@@ -13,3 +13,4 @@ def homedata(request):
         'address':'Kathmandu',
     }
     return JsonResponse(data)
+
