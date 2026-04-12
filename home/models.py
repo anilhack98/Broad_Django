@@ -15,7 +15,6 @@ class Grade(models.Model):
     is_active=models.BooleanField(default=False)
     percentage=models.FloatField()
     desc=models.TextField()
-    desc=models.TextField()
     value=models.DecimalField(max_digits=10,decimal_places=2,default="1.1")
 
     class Meta:
