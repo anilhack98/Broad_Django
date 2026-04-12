@@ -72,3 +72,8 @@ def update_student(request,id):
         "form":form
     }
     return render(request,'student/edit.html',context)
+
+def delete_student(request,id):
+    data=Student.objects.get(id=id) #fetch the existing student data based on the provided id
+    data.delete() #delete the fetched student record from the database
+    return redirect('/student') #redirect to the student list page after deletion

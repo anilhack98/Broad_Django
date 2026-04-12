@@ -37,7 +37,11 @@
                             <td>
                                 <span class="badge bg-success">{{ i.label }}</span>
                             </td>
-                            <td><a href="/student/update/{{i.id}}">Update</a></td> # provide a link to the update page for each student record, passing the student's id as a parameter in the URL to identify which record to update.
+                            <td>
+                                <a href="/student/update/{{i.id}}" class="badge bg-success">Update</a> <!-- provide a link to the update page for each student record, passing the student's id as a parameter in the URL to identify which record to update. -->
+                                <a href="/student/delete/{{i.id}}" class="badge bg-danger">DELETE</a>
+                            </td>
+                                
                         </tr>
                         {% empty %}
                         <tr>
