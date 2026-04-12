@@ -41,3 +41,10 @@ Models.objects.get(): Returns single data only from model, does not support mult
 Models.objects.values(): return only the  field values from model
 Models.objects.count(): Return the count of objects in the module.
  
+### Shell for creating data 
+-> Student.objects.create(name="Gita",address="Simra",label="JS") 
+
+
+##### To install faker
+-> uv add faker
+
